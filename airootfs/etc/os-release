@@ -1,0 +1,11 @@
+NAME="Archmox"
+PRETTY_NAME="Archmox (Proxmox stack on Arch Linux)"
+ID=archmox
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://archmox.acreetionos.org"
+DOCUMENTATION_URL="https://github.com/archmox/archmox"
+SUPPORT_URL="https://github.com/archmox/archmox/issues"
+BUG_REPORT_URL="https://github.com/archmox/archmox/issues"
+VARIANT="Installer"
+VARIANT_ID="installer"
